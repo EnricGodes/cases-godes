@@ -68,6 +68,16 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000 in your browser.
 
+## Deployment
+
+Hosted on Cloudflare Workers Static Assets (account egodes@vasava.es, zone godes.org) at
+https://cases.godes.org. `wrangler.jsonc` publishes the repo root; `.assetsignore` keeps `docs/`,
+`.git`, `CLAUDE.md` and the config itself out. Deploy with:
+
+```bash
+npx wrangler deploy
+```
+
 ## Git Workflow
 
 This project uses GitHub (EnricGodes/cases-godes) for version control. **As work is completed, commit changes to git with clean, descriptive commit messages and push to GitHub.** This ensures we never lose work and maintain a clear history of changes. Each commit message should explain what changed and why, making it easy to understand the project's evolution.
